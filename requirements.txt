@@ -1,0 +1,15 @@
+# On top of SANA's env (third_party/Sana/environment_setup.sh). The pins are the versions the released data and
+# results were made with: numpy, Pillow and OpenCV set the exact pixels before the VAE.
+numpy==2.4.6
+pillow==11.3.0
+opencv-python==5.0.0.93
+diffusers==0.39.0
+safetensors==0.8.0
+truckscenes-devkit==1.2.0
+pyquaternion==0.9.9
+pypcd4==1.4.3  # the TruckScenes devkit reads its .pcd files with it
+nuscenes-devkit==1.2.0
+scipy==1.17.1
+# Evaluation (eval/)
+matplotlib==3.11.2
+pytorch-fid==0.3.0

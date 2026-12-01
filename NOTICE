@@ -1,0 +1,11 @@
+RadGB
+Copyright 2026 the RadGB authors
+
+This project builds on:
+
+- SANA-Video (NVlabs/Sana, Apache License 2.0), used as a git submodule in third_party/Sana, unmodified.
+  https://github.com/NVlabs/Sana
+
+- RadarGen (Borreda et al.): the radar map representation (density, RCS and Doppler BEV maps) and the point recovery
+  by sparse deconvolution (radgb/radar.py) follow RadarGen's method and settings.
+  https://github.com/tomerborreda/RadarGen
