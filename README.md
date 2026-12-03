@@ -1,4 +1,4 @@
-# RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine
+# <img src="assets/logo.png" alt="" height="36" align="top"> RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine
 
 <p align="center"><img src="assets/teaser.png" alt="RadGB jointly generates camera video and radar from 3D boxes, ego trajectory, text and camera frames. Left: three generated scenes with their inputs, one object linked across the boxes, the camera and the radar. Right: a camera-radar detector trained on real data keeps most of its real-data score on RadGB scenes from good to poor visibility, but drops on the two baselines." width="100%"></p>
 
