@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/teaser.png" alt="RadGB jointly generates camera video and radar from 3D boxes, ego trajectory, text and camera frames. Left: three generated scenes with their inputs, one object linked across the boxes, the camera and the radar. Right: a camera-radar detector trained on real data keeps most of its real-data score on RadGB scenes from good to poor visibility, but drops on the two baselines." width="100%"></p>
 
-<p align="center"><a href="https://radgb.github.io/static/RadGB.pdf">Paper</a> · <a href="https://radgb.github.io">Project page</a> · Checkpoints (soon)</p>
+<p align="center"><a href="https://arxiv.org/abs/2612.05501">Paper</a> · <a href="https://radgb.github.io">Project page</a> · Checkpoints (soon)</p>
 
 Code for the paper *RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine*. RadGB is a
 single video diffusion model that generates a driving camera video and its radar together, from
@@ -143,10 +143,11 @@ Static, Moving, Temporal). Add `--camera --i3d <i3d_torchscript.pt>` for FID and
 ## Citation
 
 ```bibtex
-@article{radgb2026,
-  title  = {RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine},
-  author = {Keidar, Merav and Klinghoffer, Tzofi and Borreda, Tomer and Litany, Or},
-  year   = {2026}
+@article{keidar2026radgb,
+  title   = {RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine},
+  author  = {Keidar, Merav and Klinghoffer, Tzofi and Borreda, Tomer and Litany, Or},
+  journal = {arXiv preprint arXiv:2612.05501},
+  year    = {2026}
 }
 ```
 
