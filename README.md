@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/teaser.png" alt="RadGB jointly generates camera video and radar from 3D boxes, ego trajectory, text and camera frames. Left: three generated scenes with their inputs, one object linked across the boxes, the camera and the radar. Right: a camera-radar detector trained on real data keeps most of its real-data score on RadGB scenes from good to poor visibility, but drops on the two baselines." width="100%"></p>
 
-<p align="center"><a href="https://arxiv.org/abs/2612.05501">Paper</a> · <a href="https://radgb.github.io">Project page</a> · Checkpoints (soon)</p>
+<p align="center"><a href="https://arxiv.org/abs/2612.05501">Paper</a> · <a href="https://radgb.github.io">Project page</a> · <a href="https://huggingface.co/RadGB/RadGB">Checkpoints</a></p>
 
 Code for the paper *RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine*. RadGB is a
 single video diffusion model that generates a driving camera video and its radar together, from
@@ -119,7 +119,7 @@ effective batch of 16 clips, in about 74 hours on 8 NVIDIA H200 GPUs.
 
 ## Generation
 
-The trained checkpoints (TruckScenes and nuScenes) will be released soon.
+Download the TruckScenes checkpoint with `hf download RadGB/RadGB radgb.pt --local-dir .` The nuScenes checkpoint will be released soon.
 
 ```bash
 python -m radgb.sample --ckpt radgb.pt --data $DATA --setting joint --out out/joint
